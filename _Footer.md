@@ -1,0 +1,1 @@
+![PROYECTO UPC/EPE (TAXIPE)](https://raw.githubusercontent.com/achamogit/taxipe/master/app/assets/images/taxipe_ico.png)
